@@ -64,7 +64,7 @@ jobs:
         with:
           submodules: true
       - name: Build wheels
-        uses: pypa/cibuildwheel@v4.3.5
+        uses: pypa/cibuildwheel@v4.4.0
         env:
           # the rest of the configuration is in pyproject.toml
           CIBW_BUILD: >-
